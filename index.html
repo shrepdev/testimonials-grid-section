@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <title>Frontend Mentor | [Challenge Name Here]</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    body,
+    html {
+      margin: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-left: 24px;
+      padding-right: 24px;
+      padding-top: 36px;
+      padding-bottom: 36px;
+      background-color: hsl(214, 17%, 92%);
+
+
+      font-size: 13px;
+      color: white;
+
+      font-family: 'Barlow Semi Condensed';
+      font-weight: 500;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .first-column {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .second-column {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .Daniel {
+      position: relative;
+      background-color: hsl(263, 55%, 52%);
+    }
+
+    .Jonathan {
+      background-color: hsl(217, 19%, 35%);
+    }
+
+    .Jeanette {
+      color: black;
+      background-color: white;
+    }
+
+    .Patrick {
+      background-color: hsl(219, 29%, 14%);
+    }
+
+    .Kira {
+      color: black;
+      background-color: white;
+    }
+
+    .testimonial-card {
+      display: flex;
+      flex-direction: column;
+      border-radius: 4px;
+      width: 200px;
+      max-width: 90%;
+      padding: 32px;
+      gap: 1rem;
+      box-shadow: 15px 20px 30px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .reviews-title {
+      font-weight: 600;
+      font-size: 1rem;
+      z-index: 2;
+    }
+
+    .svg-image{
+      display: none;
+    }
+
+    .testimonial-details {
+      display: flex;
+      gap: 14px;
+    }
+
+
+    img {
+      width: 28px;
+      height: 28px;
+      border-radius: 14px;
+    }
+
+    .name {
+      display: flex;
+      flex-direction: column;
+    }
+
+    @media (min-width: 892px) {
+      body {
+        display: flex;
+        justify-content: center;
+        align-self: center;
+        height: 100vh;
+      }
+
+      .container {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 20px;
+        max-width: 1200px;
+      }
+
+      .Daniel {
+        position: relative;
+        background-color: hsl(263, 55%, 52%);
+        grid-column: 1 / span 2;
+        grid-row: 1;
+      }
+
+      .svg-image {
+        position: absolute;
+        width: 92px;
+        height: 92px;
+        border-radius: 0;
+        right: 50px;
+        top: 0px;
+        z-index: 1;
+      }
+
+      .Jonathan {
+        background-color: hsl(217, 19%, 35%);
+        grid-column: 3;
+        grid-row: 1;
+      }
+
+      .Jeanette {
+        color: black;
+        background-color: white;
+        grid-column: 1;
+        grid-row: 2;
+      }
+
+      .Patrick {
+        background-color: hsl(219, 29%, 14%);
+        grid-column: 2/ span 2;
+        grid-row: 2;
+      }
+
+      .Kira {
+        color: black;
+        background-color: white;
+        grid-column: 4 / 5;
+        grid-row: 1 / 3;
+      }
+
+      .testimonial-card {
+        width: auto;
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="Daniel testimonial-card">
+      <div class="testimonial-details">
+        <img src="images/image-daniel.jpg">
+        <img src="images/bg-pattern-quotation.svg" class="svg-image ">
+        <div class="name">
+          <div>Daniel Clifford</div>
+          <div>Verified Graduate</div>
+        </div>
+      </div>
+      <div class="reviews-title">
+        I received a job offer mid-course, and the subjects I learned were current, if not more so,
+        in the company I joined. I honestly feel I got every penny’s worth.
+      </div>
+      <div class="reviews">
+        “ I was an EMT for many years before I joined the bootcamp. I’ve been looking to make a
+        transition and have heard some people who had an amazing experience here. I signed up
+        for the free intro course and found it incredibly fun! I enrolled shortly thereafter.
+        The next 12 weeks was the best - and most grueling - time of my life. Since completing
+        the course, I’ve successfully switched careers, working as a Software Engineer at a VR startup. ”</div>
+    </div>
+    <div class="Jonathan testimonial-card">
+      <div class="testimonial-details">
+        <img src="images/image-jonathan.jpg">
+        <div class="name">
+          <div>Jonathan Walters</div>
+          <div>Varified Graduate</div>
+        </div>
+      </div>
+      <div class="reviews-title">
+        The team was very supportive and kept me motivated
+      </div>
+      <div class="reviews">
+        “ I started as a total newbie with virtually no coding skills. I now work as a mobile engineer
+        for a big company. This was one of the best investments I’ve made in myself. ”
+      </div>
+    </div>
+    <div class="Jeanette testimonial-card">
+      <div class="testimonial-details">
+        <img src="images/image-jeanette.jpg">
+
+        <div class="name">
+          <div>Jeanette Harmon</div>
+          <div>Varified Graduate</div>
+        </div>
+      </div>
+      <div class="reviews-title">
+        An overall wonderful and rewarding experience
+      </div>
+      <div class="reviews">
+        “ Thank you for the wonderful experience! I now have a job I really enjoy, and make a good living
+        while doing something I love. ”</div>
+    </div>
+    <div class="Patrick testimonial-card">
+      <div class="testimonial-details">
+        <img src="images/image-patrick.jpg">
+
+        <div class="name">
+          <div>Patrick Abrams</div>
+          <div>Verified Graduate</div>
+        </div>
+      </div>
+      <div class="reviews-title">
+        Awesome teaching support from TAs who did the bootcamp themselves. Getting guidance from them and
+        learning from their experiences was easy.
+      </div>
+      <div class="reviews">
+        “ The staff seem genuinely concerned about my progress which I find really refreshing. The program
+        gave me the confidence necessary to be able to go out in the world and present myself as a capable
+        junior developer. The standard is above the rest. You will get the personal attention you need from
+        an incredible community of smart and amazing people. ”</div>
+    </div>
+    <div class="Kira testimonial-card">
+      <div class="testimonial-details">
+        <img src="images/image-kira.jpg">
+
+        <div class="name">
+          <div>Kira Whittle</div>
+          <div>Verified Graduate</div>
+        </div>
+      </div>
+      <div class="reviews-title">
+        Such a life-changing experience. Highly recommended!
+      </div>
+      <div class="reviews">
+        “ Before joining the bootcamp, I’ve never written a line of code. I needed some structure from
+        professionals who can help me learn programming step by step. I was encouraged to enroll by a former
+        student of theirs who can only say wonderful things about the program. The entire curriculum and staff
+        did not disappoint. They were very hands-on and I never had to wait long for assistance. The agile team
+        project, in particular, was outstanding. It took my learning to the next level in a way that no tutorial
+        could ever have. In fact, I’ve often referred to it during interviews as an example of my developent
+        experience. It certainly helped me land a job as a full-stack developer after receiving multiple offers.
+        100% recommend! ”</div>
+    </div>
+  </div>
+</body>
+
+</html>
